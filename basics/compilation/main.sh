@@ -1,0 +1,1 @@
+g++ name.cpp -Wall -Wextra --std=c++17 -o name; .\name.out

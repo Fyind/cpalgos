@@ -1,0 +1,1 @@
+解决 $ax+by=gcd(a,b)$ 定义好d,x,y 最后 d 是gcd , x,y 是解 

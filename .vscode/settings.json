@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "vector": "cpp",
+        "flat_map": "cpp",
+        "flat_set": "cpp",
+        "tuple": "cpp"
+    }
+}
